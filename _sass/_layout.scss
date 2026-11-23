@@ -31,6 +31,11 @@ body.sticky-bottom-footer {
   max-width: $max-content-width;
 }
 
+// Wider container for pages with `wide: true` (e.g. CV)
+.container.container-wide {
+  max-width: 1200px;
+}
+
 // Profile
 .profile {
   img {
