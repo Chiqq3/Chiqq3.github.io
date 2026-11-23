@@ -18,13 +18,13 @@
   type: time_table
   contents:
     - title: Ph.D. in Information Engineering
-      institution: The University of Tokyo (QS #39, 2027), Tokyo, Japan
+      institution: "The University of Tokyo (QS #39, 2027), Tokyo, Japan"
       year: 2024 - Present
       description:
         - "<b>Scholarship:</b> JST SPRING GX (Advanced Human Resource Development Leading Green Transformation)"
         - "<b>Focus:</b> Learning-based user association for blockage-aware mmWave V2X networks"
     - title: Master of Engineering
-      institution: Tokyo Institute of Technology (QS #97, 2027), Tokyo, Japan
+      institution: "Tokyo Institute of Technology (QS #97, 2027), Tokyo, Japan"
       year: 2020 - 2022
       description:
         - "<b>Specialization:</b> Wireless Communication Engineering & Electromagnetics"
@@ -96,7 +96,7 @@
       items:
         - '<b>[AAAI 2027]</b> H. Wu, B. Qian, H. Si, <b>W. Chi</b>, E. Javanmardi, H. Zhou, M. Tsukada, "Sparsity and Evidential Uncertainty Enabled Communication and Sampling for Collaborative Semantic Occupancy Prediction," Proceedings of the AAAI Conference on Artificial Intelligence, 2027. <i>(Under Review, CORE A*)</i>'
         - '<b>[GLOBECOM 2026]</b> <b>W. Chi</b>, M. Tsukada, "Blockage-Aware Non-stationary Dynamic Bandit for User Association in mmWave V2X Networks," IEEE Global Communications Conference (GLOBECOM) 2026. <i>(Under Review)</i>'
-        - '<b>[VNC 2026]</b> <b>W. Chi</b>, X. He, M. Tsukada, "Fast-Adapting V2X Networks: A Dynamic Context Clustering Multi-Armed Bandits," IEEE Vehicular Networking Conference (VNC), Canada, Jun. 2026. <i>(<a href=''https://vnc2026.ieee-vnc.org/wednesday-june-10''>Accepted</a>)</i>'
+        - '<b>[VNC 2026]</b> <b>W. Chi</b>, X. He, M. Tsukada, "Fast-Adapting V2X Networks: A Dynamic Context Clustering Multi-Armed Bandits," IEEE Vehicular Networking Conference (VNC), Montreal, Canada, Jun. 2026, pp. 1-6. <i>(Peer Reviewed & Oral Presentation, <a href=''https://ieeexplore.ieee.org/document/11629174''>IEEE Xplore</a>)</i>'
         - '<b>[VTC 2024]</b> <b>W. Chi</b>, J. Nakazato, T. Murakami, M. Tsukada, "V2I Blockage Modeling and Performance Evaluation for Connected Autonomous Vehicle," IEEE 99th Vehicular Technology Conference (VTC2024-Spring), Singapore, Jun. 2024. <i>(Peer Reviewed & Oral Presentation, <a href=''https://ieeexplore.ieee.org/document/10683381''>IEEE Xplore</a>)</i>'
         - '<b>[AOTULE 2021]</b> <b>W. Chi</b>, N. Keerativoranan, J. Takada, "Outdoor mmWave Band Tx Localization Using Scattering Path under Spectrum Sharing Scenario," 13th AOTULE Student Conference, Korea, Nov. 2021. <i>(Oral Presentation)</i>'
 
