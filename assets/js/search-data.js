@@ -232,6 +232,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-09-04CIV2026/";
+            },},{id: "news-presented-at-ieee-globecom-2026-in-macau",
+          title: '🎰 Presented at IEEE GLOBECOM 2026 in Macau!',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-12GLOBECOM2026/";
             },},{id: "projects-wisj-ml-summer-school",
           title: 'WISJ ML Summer School',
           description: "",
